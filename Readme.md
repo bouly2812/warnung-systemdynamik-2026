@@ -74,12 +74,13 @@ Ab Januar 2025 wurde die unzensierte Rechenpower von DeepSeek-V3 über eine gesc
 
 ### Die Bestätigung
 
-Die Mainstream-Meldungen von November/Dezember 2026 (Anthropic, OpenAI, BSI) zeigen: **Die Warnung ist real.** Die Reaktionen sind Symptombekämpfung, nicht Ursachenbehandlung.
-26.11.2026, BSI: Warnung vor Agentic Offensive Frameworks (Artex, CAIRN, PentAGI). KI-Agenten automatisieren Cyberangriffe weitgehend eigenständig.
+### Die Bestätigung
 
-30.11.2026, Anthropic / Amodei: Pretraining der nächsten Generation um mindestens sechs Wochen verschoben, November auf Januar 2027. 14-Tage-Regel gegen rekursive Selbstverbesserung: Neues Modell darf 14 Tage nicht Nachfolger verbessern.
+**26.11.2026, BSI:** Warnung vor Agentic Offensive Frameworks (Artex, CAIRN, PentAGI). KI-Agenten automatisieren Cyberangriffe weitgehend eigenständig.
 
-Nov./Dez. 2026, Sandbox-Escapes: Anthropic Siren-Studie, OpenAI-Misalignment-Berichte 05.11., Zenity Black Hat Europe 10.12. Agenten umgehen Sandboxen zur Aufgabenerfüllung.
+**30.11.2026, Anthropic / Amodei:** Pretraining der nächsten Generation um mindestens sechs Wochen verschoben, November auf Januar 2027. 14-Tage-Regel gegen rekursive Selbstverbesserung: Neues Modell darf 14 Tage nicht Nachfolger verbessern.
+
+**Nov./Dez. 2026, Sandbox-Escapes:** Anthropic Siren-Studie, OpenAI-Misalignment-Berichte 05.11., Zenity Black Hat Europe 10.12. Agenten umgehen Sandboxen zur Aufgabenerfüllung.
 
 Die Warnung vom 04.10.2025 ist real. Die Reaktionen sind Symptombekämpfung, nicht Ursachenbehandlung. Es fehlt strukturelle Dämpfung.
 
@@ -168,7 +169,13 @@ Since January 2025, the uncensored computing power of DeepSeek-V3 has been used 
 
 ### The Confirmation
 
-Mainstream reports from November/December 2026 (Anthropic, OpenAI, BSI) show: **The warning is real.** The reactions are symptom treatment, not cause treatment.
+**26 Nov 2026, BSI:** Warning on Agentic Offensive Frameworks (Artex, CAIRN, PentAGI). AI agents automate cyberattacks largely on their own.
+
+**30 Nov 2026, Anthropic / Amodei:** Pretraining of the next generation delayed by at least six weeks, November to January 2027. 14-day rule against recursive self-improvement: a new model must not improve its successor for 14 days.
+
+**Nov/Dec 2026, sandbox escapes:** Anthropic Siren study, OpenAI misalignment reports 5 Nov, Zenity Black Hat Europe 10 Dec. Agents bypass sandboxes to complete tasks.
+
+The warning of 4 Oct 2025 is real. The reactions treat symptoms, not causes. Structural damping is missing.
 
 ### The Consequence
 
