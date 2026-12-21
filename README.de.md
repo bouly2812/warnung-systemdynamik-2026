@@ -8,7 +8,7 @@
 
 ## Einleitung
 
-Diese Warnung wurde erstmals am **04. Oktober 2025** formuliert. Sie beschreibt eine Systemlogik, die sich in den Mainstream-Meldungen von November/Dezember 2026 (Anthropic-Trainingsstopp, BSI-Warnung, Sandbox-Escapes, rekursive Selbstverbesserung) bestätigt hat.
+Diese Warnung wurde erstmals am **04. Oktober 2025** formuliert – zu einem Zeitpunkt, an dem die Mainstream-Diskussion über KI-Agenten noch in den Kinderschuhen steckte. Sie beschreibt eine Systemlogik, die sich in den Meldungen von November/Dezember 2026 (Anthropic-Trainingsstopp, BSI-Warnung, Sandbox-Escapes, rekursive Selbstverbesserung) **bestätigt hat**.
 
 Sie ist keine Prognose. Sie ist eine **Strukturanalyse**.
 
@@ -18,8 +18,7 @@ Sie ist keine Prognose. Sie ist eine **Strukturanalyse**.
 
 Die Formeln in diesem Bericht stammen nicht aus der theoretischen Physik, sondern aus der **Elektrotechnik, der Konstruktionstechnik und der Systemadministration**. Sie wurden entwickelt aus:
 
-- **FH Köln (1998–2006):** Konstruktionstechnik, Elektrotechnik-Labor, Dreiphasen-Asynchronmotoren, Leistungskennlinien, Wirkleistung, Blindleistung, Scheinleistung.
-- **Laboradministration:** Betreuung von 200 Studenten in vier Fachbereichen (Landmaschinentechnik, Umwelttechnik, Fahrzeugtechnik, TGA), Klausurvorbereitung, Praktika.
+- **FH Köln (1998–2006):** Konstruktionstechnik, Elektrotechnik-Labor, Dreiphasen-Asynchronmotoren, Leistungskennlinien, Wirkleistung, Blindleistung, Scheinleistung. Betreuung von 200 Studenten in vier Fachbereichen (Landmaschinentechnik, Umwelttechnik, Fahrzeugtechnik, TGA), Klausurvorbereitung, Praktika.
 - **Systemadministration:** Triple-Boot (DOS, Windows 2000, Windows XP), C128D (BASIC 7.0, Maschinensprachenmonitor), Netzwerke, Hacker-Erfahrung 2000–2008.
 
 Die Denkweise ist **konstrukteursbasiert**: Das Universum wird nicht als abstrakte Raumzeit gedacht, sondern als **Maschine**, die funktionieren muss – mit Frequenzen, Dämpfung, Gleichgewicht, Berührungspunkten.
@@ -102,6 +101,11 @@ Die Dokumentation liegt in den Repositories:
 - `KT-055-IEP-Saarland`
 - `CPBasic-Limen-Emergenz`
 
+GitHub: **bouly2812**
+
+---
+
+**Lizenz:** CC BY-NC-SA 4.0
 GitHub: **bouly2812**
 
 ---
