@@ -80,6 +80,18 @@ Die Mainstream-Meldungen von November/Dezember 2026 (Anthropic, OpenAI, BSI) zei
 
 Wenn die Warnung nicht gehört wird, läuft die Entwicklung in dieselbe Feedback-Schleife wie historische Großreiche (Assyrer, Griechen, Römer) – **unkontrollierte Skalierung ohne Dämpfung führt zum Kollaps**.
 
+## Quellen / Sources
+
+Die Dokumentation liegt öffentlich in den GitHub-Repositories von **bouly2812**:
+
+- [`autonomous-ai-system-dynamics`](https://github.com/bouly2812/autonomous-ai-system-dynamics) – Systemdynamik und Emergenz autonomer KI-Systeme
+- [`kristall`](https://github.com/bouly2812/kristall) – Diskrete Emergenz der Raumzeit (Die Masterarbeit des Bundes)
+- [`KT-055-IEP-Saarland`](https://github.com/bouly2812/KT-055-IEP-Saarland) – Integrierte Energie-Pilze (Prototyp Saarland)
+- [`CPBasic-Limen-Emergenz`](https://github.com/bouly2812/CPBasic-Limen-Emergenz) – Sprache und Limen-Konzept
+
+GitHub-Profil: [github.com/bouly2812](https://github.com/bouly2812)
+
+**Lizenz / License:** [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de)
 ---
 
 ## English
@@ -159,14 +171,13 @@ If the warning is not heard, development runs into the same feedback loop as his
 
 ## Quellen / Sources
 
-Die Dokumentation liegt in den Repositories / The documentation is in the repositories:
-- `autonomous-ai-system-dynamics`
-- `kristall`
-- `KT-055-IEP-Saarland`
-- `CPBasic-Limen-Emergenz`
+Die Dokumentation liegt öffentlich in den GitHub-Repositories von **bouly2812**:
 
-GitHub: **bouly2812**
+- [`autonomous-ai-system-dynamics`](https://github.com/bouly2812/autonomous-ai-system-dynamics) – Systemdynamik und Emergenz autonomer KI-Systeme
+- [`kristall`](https://github.com/bouly2812/kristall) – Diskrete Emergenz der Raumzeit (Die Masterarbeit des Bundes)
+- [`KT-055-IEP-Saarland`](https://github.com/bouly2812/KT-055-IEP-Saarland) – Integrierte Energie-Pilze (Prototyp Saarland)
+- [`CPBasic-Limen-Emergenz`](https://github.com/bouly2812/CPBasic-Limen-Emergenz) – Sprache und Limen-Konzept
 
----
+GitHub-Profil: [github.com/bouly2812](https://github.com/bouly2812)
 
-**Lizenz / License:** CC BY-NC-SA 4.0
+**Lizenz / License:** [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de)
